@@ -1,0 +1,19 @@
+# Environment files
+.env
+scripts/.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# PostgreSQL database files
+postgres/
+
+# Jupyter
+.ipynb_checkpoints/

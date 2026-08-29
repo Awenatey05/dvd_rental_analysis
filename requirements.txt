@@ -1,0 +1,16 @@
+pandas
+numpy
+pyspark
+psycopg2-binary
+sqlalchemy
+jupyter
+ipykernel
+matplotlib
+seaborn
+scikit-learn
+streamlit
+python-dotenv
+boto3
+pyarrow
+fastparquet
+s3fs
